@@ -1,0 +1,68 @@
+.bg-for-page {
+    background-color: #225db0;
+    width: 50vw;
+    height: 80vw;
+}
+.home-page-heading {
+    color: #ffffff;
+    font-size: 25px;
+    font-family: "Roboto";
+    text-align: left;
+}
+.para-tag {
+    color: #ffffff;
+    font-size: 15px;
+    font-family: "Roboto";
+    text-align: left;
+}
+.home-cantainer {
+    background-color: #ffffff;
+    width: 22vw;
+    height: 15vw;
+    margin-left: 20px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.home-pics {
+    width: 80px;
+    height: 50px;
+}
+.artical-name {
+    color: #1f2933;
+    font-size: 18px;
+    font-family: "Roboto";
+    text-align: center;
+    padding-top: 10px;
+}
+.carousel-pic {
+    width: 50vw;
+    height: 200px;
+}
+.ul-page-heading {
+    color: #ffffff;
+    font-size: 20px;
+    font-family: "Roboto";
+    padding-top: 10px;
+    padding-left: 10px;
+    text-align: left;
+}
+.list-items {
+    color: #ffffff;
+    font-size: 14px;
+    font-family: "Roboto";
+    padding-top: 6px;
+    padding-left: 15px;
+    text-align: left;
+}
+.button {
+    color: #ffffff;
+    font-size: 10px;
+    font-family: "Roboto";
+    text-align: center;
+    border-color: #ffffff;
+    width: 60px;
+    height: 30px;
+    border-width: 1px;
+    background-color: #225db0;
+    margin-left: 150px;
+}
